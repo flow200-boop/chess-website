@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grandmaster | Premium Chess Experience</title>
+    <meta name="description" content="A premium chess website to play, watch, and challenge bots.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blob blob-1"></div>
+    <div class="background-blob blob-2"></div>
+    
+    <nav class="navbar glass">
+        <div class="container">
+            <a href="#" class="logo">Grandmaster<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#" data-section="play" class="active">Play</a></li>
+                <li><a href="#" data-section="watch">Watch</a></li>
+                <li><a href="#" data-section="bots">Play Bots</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Play Section -->
+        <section id="section-play" class="active-section">
+            <div class="game-layout">
+                <div class="board-container glass">
+                    <div id="play-board" style="width: 100%"></div>
+                </div>
+                <div class="info-panel glass">
+                    <h2>Play Local</h2>
+                    <p class="status">White to move</p>
+                    <div class="move-history">
+                        <h3>History</h3>
+                        <div id="play-history" class="history-list"></div>
+                    </div>
+                    <button id="reset-play" class="btn btn-secondary">New Game</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Watch Section -->
+        <section id="section-watch">
+            <div class="game-layout">
+                <div class="board-container glass">
+                    <div id="watch-board" style="width: 100%"></div>
+                </div>
+                <div class="info-panel glass">
+                    <h2>Famous Games</h2>
+                    <p class="game-title">Game of the Century</p>
+                    <p class="game-info">Donald Byrne vs Bobby Fischer (1956)</p>
+                    <div class="playback-controls">
+                        <button id="watch-start" class="btn btn-icon">⏮</button>
+                        <button id="watch-prev" class="btn btn-icon">◀</button>
+                        <button id="watch-play" class="btn btn-primary">Play</button>
+                        <button id="watch-next" class="btn btn-icon">▶</button>
+                        <button id="watch-end" class="btn btn-icon">⏭</button>
+                    </div>
+                    <div class="move-history">
+                        <h3>Game Notation</h3>
+                        <div id="watch-history" class="history-list"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Play Bots Section -->
+        <section id="section-bots">
+            <div class="game-layout">
+                <div class="board-container glass">
+                    <div id="bot-board" style="width: 100%"></div>
+                </div>
+                <div class="info-panel glass">
+                    <h2>Vs. DeepMind Bot</h2>
+                    <p class="bot-status">Your turn (White)</p>
+                    <div class="difficulty-selector">
+                        <label>Difficulty:</label>
+                        <select id="bot-difficulty" class="glass">
+                            <option value="1">Beginner</option>
+                            <option value="2">Intermediate</option>
+                            <option value="3" selected>Advanced</option>
+                        </select>
+                    </div>
+                    <div class="move-history">
+                        <h3>Game Log</h3>
+                        <div id="bot-history" class="history-list"></div>
+                    </div>
+                    <button id="reset-bot" class="btn btn-secondary">Restart Bot Game</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- JS Dependencies -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
